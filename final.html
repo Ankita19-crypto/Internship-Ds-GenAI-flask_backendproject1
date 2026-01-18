@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h2>Regex Result</h2>
+
+{% if error %}
+<p style="color:red">{{ error }}</p>
+{% endif %}
+
+{% if matches %}
+    <h3>Matches Found:</h3>
+    <ul>
+        {% for m in matches %}
+        <li>{{ m }}</li>
+        {% endfor %}
+    </ul>
+{% else %}
+<p>No matches found</p>
+{% endif %}
+
+<a href="/">Go Back</a>
+
+</body>
+</html>

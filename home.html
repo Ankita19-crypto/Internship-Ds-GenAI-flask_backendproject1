@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Regex Matcher Tool:</h2>
+    <form action="/result" method="POST">
+        Text:
+        <input type="text" name="text" columns="30"required><br><br>
+        Regular Expression:
+        <input type="text" name="pattern" columns="30" placeholder="eg:\d+" required><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+<!-- {% if matches is not none %}        
+    <h3>Matches:</h3>
+    {% if matches %}
+    <ul>
+        {% for m in matches %}
+        <li>{{ m }}</li>
+        {% endfor %}
+    </ul>
+    {%else%}
+        <p>No Matches found</p>
+    {% endif %}
+{% endif %} -->
+</body>
+
+
+</html>
